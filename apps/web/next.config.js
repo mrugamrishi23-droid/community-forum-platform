@@ -1,0 +1,1 @@
+/** @type {import('next').NextConfig} */ const config={output:'standalone',experimental:{serverActions:{bodySizeLimit:'5mb'}}}; module.exports=config;
